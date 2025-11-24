@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript callbacks</h2>
+    <script>
+        function display1(message){
+            document.write(" The sum is ")
+            document.write(message);
+        }
+        document.write("<br>")
+
+
+
+        function display(value){
+            document.write(value);
+        }
+        function add(a,b,fun){
+            var suum=a+b
+            fun (suum)
+        }
+         add(10, 20, display);
+         add(100, 200, display1);
+
+            
+        
+       
+
+    </script>
+</body>
+</html>
